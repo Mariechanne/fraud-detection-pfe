@@ -5,7 +5,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/Tests-22%20passing-success.svg)](tests/)
 
-> **Projet de Fin d'Études** — Détection automatique de transactions bancaires frauduleuses par Machine Learning
+> **Projet de Fin d'Études** : Détection automatique de transactions bancaires frauduleuses par Machine Learning
 
 Application web interactive développée avec **Streamlit** permettant de détecter les fraudes bancaires en temps réel avec une précision exceptionnelle (**PR-AUC: 0.833**, **ROC-AUC: 0.973**).
 
@@ -483,7 +483,7 @@ Ce projet est sous licence **MIT**. Voir le fichier [LICENSE](LICENSE) pour plus
 ## 🙏 Remerciements
 
 - **Dataset** : [Credit Card Fraud Detection (Kaggle)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) par ULB Machine Learning Group
-- **Encadrement** : M. DOUMI KARIM / M. KHALID BENABBESS - ESLSCA Paris – Campus Rabat
+- **Encadrement** : M. DOUMI KARIM / M. KHALID BENABBESS - ESLSCA Paris, campus de Rabat
 - **Inspirations** : Documentation scikit-learn, SMOTE paper, SHAP paper
 
 ---
@@ -522,7 +522,7 @@ Ce projet est sous licence **MIT**. Voir le fichier [LICENSE](LICENSE) pour plus
 
 **Développé avec ❤️ pour la détection de fraudes bancaires**
 
-*Projet de Fin d'Études — ESLSCA Rabat*
+*Projet de Fin d'Études, ESLSCA Rabat*
 
 ⭐ **N'oubliez pas de mettre une étoile sur GitHub si ce projet vous a aidé !** ⭐
 
